@@ -59,4 +59,12 @@ the human and mouse read distributions begin to separate. The upper reads
 boundary is fixed at the maximum. This is the internal engine called by
 \code{\link{detect_multiplets}}.
 }
+\details{
+The three thresholds are expanded in a fixed round-robin order
+(T1, then T2, then T3) and share a single patience counter. When the human
+and mouse read distributions are not cleanly separated, the final region
+can depend on the update order. The default order (T1, T2, T3) is used
+throughout. See the vignette and manuscript for a sensitivity analysis
+across all six orders.
+}
 \keyword{internal}

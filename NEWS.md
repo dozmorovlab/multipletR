@@ -1,3 +1,9 @@
+# multipletR 0.99.10
+
+* Documented the order dependence of the adaptive threshold algorithm: the
+  three thresholds expand in a fixed round-robin order and share a single
+  patience counter, so the final region can depend on the update order when
+  the human and mouse read distributions are not cleanly separated.
 # multipletR 0.99.9
 
 * Added `@importClassesFrom SingleCellExperiment SingleCellExperiment` so the
